@@ -1,0 +1,39 @@
+Student Performance & Risk Prediction System
+1. Introduction
+
+Early identification of academically at-risk students plays a crucial role in improving educational outcomes. This project focuses on predicting whether a student is at academic risk using machine learning techniques based on performance and engagement metrics.
+
+2. Dataset Description
+
+The dataset includes academic and behavioral features such as attendance percentage, assignment score, quiz score, exam score, login frequency, and study hours. A derived feature called overall score was created to represent combined academic performance. The target variable risk indicates whether a student is safe (0) or at risk (1).
+
+3. Methodology
+
+The project followed a systematic approach starting with data preprocessing and exploratory data analysis. Feature engineering was applied to enhance model performance. Multiple machine learning models were trained and evaluated to select the most suitable model.
+
+4. Machine Learning Models
+
+
+Logistic Regression (baseline model)
+
+Random Forest Classifier
+
+Gradient Boosting Classifier
+
+Among these, Random Forest performed best based on evaluation metrics and was selected as the final model.
+
+5. Evaluation Metrics
+
+Models were evaluated using accuracy, precision, recall, and F1-score. F1-score was prioritized as it provides a balanced measure between precision and recall, especially useful in classification problems with potential class imbalance.
+
+6. Feature Importance Analysis
+
+Feature importance analysis revealed that exam score, overall score, and attendance were the most significant contributors to predicting student risk. Engagement factors such as study hours and login frequency also played an important role.
+
+7. Model Deployment
+
+The trained Random Forest model was serialized using the pickle library and deployed using a Flask-based REST API. The API accepts student details in JSON format and returns the predicted risk level.
+
+8. Conclusion
+
+The Student Performance and Risk Prediction System successfully identifies students who are academically at risk. This system can support educators and institutions in taking early corrective actions to improve student outcomes.
